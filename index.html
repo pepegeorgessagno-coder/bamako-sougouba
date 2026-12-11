@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5eee5">
+  <meta name="description" content="BAMAKO SOUGOUBA — Boutique de soins et beauté. Découvrez nos crèmes, sérums, gels nettoyants, laits corporels, savons, gommages et parfums.">
+  <title>BAMAKO SOUGOUBA — Beauté & soins</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">BAMAKO SOUGOUBA · Beauté, soins et bien-être</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Bamako Sougouba, accueil">
+      <span class="brand-mark">BS</span>
+      <span><strong>BAMAKO SOUGOUBA</strong><small>LA BEAUTÉ AU QUOTIDIEN</small></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#boutique">Boutique</a><a href="#apropos">À propos</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="open-cart" aria-label="Ouvrir le panier">Panier <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">VOTRE BEAUTÉ, NOTRE ATTENTION</p>
+        <h1>Révélez votre<br><em>éclat naturel.</em></h1>
+        <p class="hero-text">Découvrez l’univers beauté de BAMAKO SOUGOUBA : soins du visage, soins du corps et parfums.</p>
+        <a class="primary-button" href="#boutique">Découvrir la boutique</a>
+      </div>
+      <div class="hero-art" aria-label="Illustration de produits de beauté">
+        <div class="sun"></div><div class="pedestal pedestal-one"></div><div class="pedestal pedestal-two"></div>
+        <div class="bottle bottle-one"><span></span></div><div class="bottle bottle-two"><span></span></div>
+        <div class="jar"><span></span></div>
+        <div class="art-caption">SOIN · ÉCLAT · CONFIANCE</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>✦ Sélection beauté</span><span>✦ Commande simple</span><span>✦ Service client à votre écoute</span>
+    </section>
+
+    <section class="shop section" id="boutique">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOTRE SÉLECTION</p><h2>La boutique</h2></div>
+        <p>Choisissez une catégorie et découvrez les articles disponibles.</p>
+      </div>
+      <div class="shop-tools">
+        <div class="filters" id="filters" aria-label="Filtrer par catégorie"></div>
+        <input id="search" type="search" placeholder="Rechercher un produit…" aria-label="Rechercher un produit">
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="catalog-note">Le catalogue est en préparation. Les produits, photos et prix seront ajoutés après validation par la boutique.</p>
+    </section>
+
+    <section class="about section" id="apropos">
+      <div class="about-symbol">BS</div>
+      <div><p class="eyebrow">NOTRE UNIVERS</p><h2>Prendre soin de soi, simplement.</h2>
+      <p>BAMAKO SOUGOUBA vous accueille dans un univers dédié aux soins et à la beauté. Notre catalogue réunira des crèmes pour le visage, sérums, gels nettoyants, laits corporels, savons, gommages, parfums et autres produits.</p></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">RESTONS EN CONTACT</p><h2>Une question ? Parlons-en.</h2>
+      <p>Contactez la boutique pour connaître les disponibilités, les prix et les modalités de livraison.</p>
+      <a class="primary-button" id="contact-whatsapp" href="#" target="_blank" rel="noopener">Contacter sur WhatsApp</a>
+      <small class="setup-warning" id="setup-warning">Le numéro WhatsApp de la boutique doit encore être configuré.</small>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">BAMAKO SOUGOUBA</a><span>© <span id="year"></span> · Tous droits réservés</span></footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Votre panier" aria-hidden="true">
+    <div class="drawer-head"><h2>Votre panier</h2><button id="close-cart" aria-label="Fermer">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Votre panier est vide.</p></div>
+    <div class="cart-total"><span>Total indicatif</span><strong id="cart-total">0 FCFA</strong></div>
+    <button class="primary-button checkout-button" id="checkout">Commander sur WhatsApp</button>
+    <small class="cart-hint">La commande sera envoyée à la boutique pour confirmation du prix, du stock et de la livraison.</small>
+  </aside>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
